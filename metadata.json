@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GatePass Native Core",
+  "description": "Clean, high-performance interface for remote gate control via GET requests. Optimized for native packaging.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

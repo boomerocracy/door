@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.gatepass.pro",
+  "appName": "GatePass Pro",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "iosScheme": "gatepass"
+  }
+}
